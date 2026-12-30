@@ -1,0 +1,14 @@
+# Only the two installable packages belong in version control.
+/outputs/*
+!/outputs/Year-Month-Added.zip
+!/outputs/Year-Month-Added-Genre.zip
+
+# Local Lexicon data and development files
+*.log
+*.db
+*.db-shm
+*.db-wal
+/development.json
+/node_modules/
+.DS_Store
+Thumbs.db

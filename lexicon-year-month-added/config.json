@@ -1,0 +1,28 @@
+{
+  "id": "local.yearmonthadded",
+  "author": {
+    "name": "Uso local",
+    "email": "plugin@localhost.invalid"
+  },
+  "actions": [
+    {
+      "id": "yearmonth.add",
+      "name": "Year-Month Added",
+      "description": "Adiciona às faixas selecionadas a tag AAAA-MM de Date Added, na categoria Year-Month Added. Preserva as outras tags.",
+      "config": {
+        "permissions": {
+          "track": {
+            "read": ["selected"],
+            "modify": ["selected"],
+            "modifyFields": ["tags"]
+          },
+          "customTag": {
+            "read": ["all"],
+            "create": true
+          }
+        },
+        "allowParallel": false
+      }
+    }
+  ]
+}

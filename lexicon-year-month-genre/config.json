@@ -1,0 +1,32 @@
+{
+  "id": "local.yearmonthgenre",
+  "author": {
+    "name": "Uso local",
+    "email": "plugin@localhost.invalid"
+  },
+  "actions": [
+    {
+      "id": "yearmonth.playlists",
+      "name": "Playlists - Year-Month Added and Genre",
+      "description": "Agrupa a seleção por tag mensal e Genre. Ordena as playlists por Key (1A, 1B, 2A, 2B…) e Energy crescente, sem remover músicas nem criar listas vazias.",
+      "config": {
+        "permissions": {
+          "track": {
+            "read": ["selected"]
+          },
+          "customTag": {
+            "read": ["all"]
+          },
+          "playlist": {
+            "read": ["all"],
+            "create": true,
+            "modify": ["all"],
+            "modifyFields": ["tracks"]
+          }
+        },
+        "allowParallel": false,
+        "exclusive": false
+      }
+    }
+  ]
+}
